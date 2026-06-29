@@ -14,6 +14,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
         <link rel="preconnect" href="https://www.kalki-intelligence.in" crossOrigin="anonymous" />
+        <meta name="google-site-verification" content="MlyT39B0Ya1DOLdb3JeOhtRLJWR4BX-WYs_fnsJwpbE" />
       </head>
       <body className={inter.className}>
         <div className="container mx-auto px-4 py-8 max-w-6xl">{children}</div>
